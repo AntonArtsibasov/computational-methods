@@ -1,0 +1,13 @@
+Lib3.m — an m-file containing all the functions needed for the lab. Among them:
+
+    Lagrange_polinomial_interpolation — function implementing interpolation by the Lagrange polynomial
+
+    Ln — function that finds the value of the Lagrange polynomial at a given value of x
+
+    Cubic_spline_interpolation — function implementing spline interpolation (the result is a cubic spline with defect 1)
+
+    Spline — function that finds the value of the spline at a given value of x
+
+    Tridiagonal_matrix_algorithm — function for solving a SLAE by the right sweep method (Thomas algorithm)
+
+MV_lab3.mlapp — the main module for working with the interface. Details on the correct way to open a similar file are described in the folder of the first laboratory work. The same place explains how to open the code.

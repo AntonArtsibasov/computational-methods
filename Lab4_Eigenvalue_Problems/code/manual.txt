@@ -1,0 +1,23 @@
+Lib4.m — an m-file containing all the functions needed for the lab. Among them:
+
+    Back_substitution — function implementing the backward substitution stage of Gaussian elimination
+
+    Gaussian_elimination_method_with_partial_pivoting — function for solving a SLAE by Gaussian elimination (with partial pivoting)
+
+    Inverse_iteration_method — function implementing the inverse iteration method (for finding the eigenvectors of matrix A and, if necessary, for refining the eigenvalues)
+
+    Scalar_product — function for computing the scalar product of vectors
+
+    norm_v_2 — function for computing the Euclidean norm of a vector
+
+    QR_algorithm — function for reducing matrix A to triangular form by unitary similarity
+
+    QR_factorization — function for computing the QR factorization of matrix A
+
+    QR_factorization_for_Hessenberg_matrix — function for computing the QR factorization of matrix A in Hessenberg form
+
+    Transform_matrix_to_the_upper_Hessenberg_form — function for reducing an arbitrary matrix A to Hessenberg form
+
+    Transform_symmetric_matrix_to_the_upper_Hessenberg_form — function for reducing a symmetric matrix A to Hessenberg form (here, thanks to the symmetry property, the number of arithmetic operations can be reduced)
+
+MV_lab4.mlapp — the main module for working with the interface. Details on the correct way to open a similar file are described in the folder of the first laboratory work. The same place explains how to open the code.

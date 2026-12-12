@@ -1,0 +1,17 @@
+Lib5.m — an m-file containing all the functions needed for the lab. Among them:
+
+    Bisection_method — function for finding the root of a nonlinear equation by the bisection method
+
+    Localization_of_roots_of_nonlinear_equations — function for localizing the roots of a nonlinear equation (a random root-finding option is also provided)
+
+    Newton_method_for_solving_nonlinear_equation — function for solving a nonlinear equation by Newton's method
+
+    Newton_method_for_solving_nonlinear_system — function for solving a system of nonlinear equations by Newton's method
+
+    norm_v_inf — function for computing the vector norm ||X||_inf
+
+MV_lab5.mlapp — the main module for working with the interface. Details on the correct way to open a similar file are described in the folder of the first laboratory work. The same place explains how to open the code.
+
+MV_lab5_graph.mlapp — an auxiliary module for graphically displaying the plots of the system's functions
+
+MV_lab5_diagram.mlapp — an auxiliary module for displaying the convergence diagram

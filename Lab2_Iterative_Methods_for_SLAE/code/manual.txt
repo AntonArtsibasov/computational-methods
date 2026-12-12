@@ -1,0 +1,43 @@
+Lib2.m — an m-file containing all the functions needed for the lab. Among them:
+
+    A_posteriori_estimate — function for computing the a posteriori estimate of the number of iterations
+
+    A_priori_estimate — function for computing the a priori estimate of the number of iterations
+
+    Back_substitution_for_lower_triangular_matrix — function implementing the backward substitution stage of Gaussian elimination for a lower triangular matrix
+
+    Back_substitution_for_upper_triangular_matrix — function implementing the backward substitution stage of Gaussian elimination for an upper triangular matrix
+
+    Inverse_of_a_lower_triangular_matrix — function for computing the inverse of a lower triangular matrix
+
+    Inverse_of_a_upper_triangular_matrix — function for computing the inverse of an upper triangular matrix
+
+    Simple_iteration_method — function for solving a SLAE by the simple iteration method
+
+    Jacobi_iteration_method — function for solving a SLAE by the Jacobi method
+
+    Gauss_Seidel_iteration_method — function for solving a SLAE by the Gauss–Seidel method
+
+    Gauss_Seidel_iteration_method_for_tridiagonal_matrix — function for solving a SLAE with a tridiagonal matrix by the Gauss–Seidel method
+
+    Successive_over_relaxation_method — function for solving a SLAE by the successive over-relaxation (SOR) method
+
+    Successive_over_relaxation_method_for_tridiagonal_matrix — function for solving a SLAE with a tridiagonal matrix by the successive over-relaxation method
+
+    Golden_section_search — function for one-dimensional minimization by the golden section search
+
+    norm_m_1 — function for computing the matrix norm ||A||_1
+
+    norm_m_inf — function for computing the matrix norm ||A||_inf
+
+    norm_v_1 — function for computing the vector norm ||X||_1
+
+    norm_v_inf — function for computing the vector norm ||X||_inf
+
+MV_lab2.mlapp — the main module for working with the interface (it implements the first part of the laboratory work: solving a SLAE of small dimension by the main iterative methods). Details on the correct way to open a similar file are described in the folder of the first laboratory work. The same place explains how to open the code.
+
+MV_lab2_tau_graphic.mlapp — an auxiliary module for graphically displaying the dependence of the norm of matrix C on the parameter tau (when analyzing the simple iteration method)
+
+MV_lab2_w_graphic.mlapp — an auxiliary module for graphically displaying the dependence of the norm of matrix C on the parameter w (when analyzing the relaxation method)
+
+MV_lab2_part2.mlapp — another module for working with the interface (it implements the second part of the laboratory work: solving a SLAE with a tridiagonal matrix by iterative methods). It is better to open this file in the same way as MV_lab2.mlapp
